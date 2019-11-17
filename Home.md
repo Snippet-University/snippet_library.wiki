@@ -2,6 +2,7 @@ Welcome to the snippet_library wiki!
 
 
 _This wiki also hosts:_
-
+* The Snip-U Technical Specification 
 * The Snip-U API Developer Kit
 * The Snip-U PHM Developer Kit
+* The Snip-U LME Developer Kit
